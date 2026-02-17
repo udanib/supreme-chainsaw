@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Event_Type__c</fullName>
+    <description>The type of compliance event that triggered this shadow record.</description>
+    <externalId>false</externalId>
+    <label>Event Type</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Governance_Violation</fullName>
+                <default>false</default>
+                <label>Governance Violation</label>
+            </value>
+            <value>
+                <fullName>Bias_Threshold_Exceeded</fullName>
+                <default>false</default>
+                <label>Bias Threshold Exceeded</label>
+            </value>
+            <value>
+                <fullName>Data_Security_Event</fullName>
+                <default>false</default>
+                <label>Data Security Event</label>
+            </value>
+            <value>
+                <fullName>Configuration_Error</fullName>
+                <default>false</default>
+                <label>Configuration Error</label>
+            </value>
+            <value>
+                <fullName>Classification_Change</fullName>
+                <default>false</default>
+                <label>Classification Change</label>
+            </value>
+            <value>
+                <fullName>Audit_Log</fullName>
+                <default>false</default>
+                <label>Audit Log</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

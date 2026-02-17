@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bias_Tolerance_Threshold__c</fullName>
+    <description>The maximum acceptable bias tolerance threshold (0.0 to 1.0). For example, 0.10 represents 10% tolerance.</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Bias Tolerance Threshold</label>
+    <precision>5</precision>
+    <required>false</required>
+    <scale>4</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>
