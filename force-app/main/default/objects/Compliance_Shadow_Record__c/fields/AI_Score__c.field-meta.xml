@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AI_Score__c</fullName>
+    <description>The confidence or risk score produced by the AI model for this decision.</description>
+    <externalId>false</externalId>
+    <label>AI Score</label>
+    <precision>16</precision>
+    <required>false</required>
+    <scale>4</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

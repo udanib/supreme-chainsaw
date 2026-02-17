@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>XAI_Explanation_Factors__c</fullName>
+    <description>Explainable AI factors that contributed to the decision, stored as structured text or JSON.</description>
+    <externalId>false</externalId>
+    <label>XAI Explanation Factors</label>
+    <length>32768</length>
+    <type>LongTextArea</type>
+    <visibleLines>5</visibleLines>
+</CustomField>

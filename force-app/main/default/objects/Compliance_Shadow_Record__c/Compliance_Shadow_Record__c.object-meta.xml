@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <deploymentStatus>Deployed</deploymentStatus>
+    <description>Immutable audit trail for high-risk AI decisions. Stores compliance shadow records that capture model versions, scores, human-in-the-loop overrides, and explainability factors.</description>
+    <label>Compliance Shadow Record</label>
+    <nameField>
+        <displayFormat>CSR-{0000000}</displayFormat>
+        <label>Shadow Record Number</label>
+        <type>AutoNumber</type>
+    </nameField>
+    <pluralLabel>Compliance Shadow Records</pluralLabel>
+    <sharingModel>Private</sharingModel>
+</CustomObject>
